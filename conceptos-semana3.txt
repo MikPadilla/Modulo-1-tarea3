@@ -1,0 +1,11 @@
+Repositorio:
+Un repositorio es el espacio donde se almacenan los archivos y el historial de un proyecto digital. Permite
+organizar el trabajo y guardar todos los cambios realizados durante el desarrollo.
+
+Commit:
+Un commit es un registro de los cambios hechos en un proyecto. Sirve para guardar avances y dejar una 
+descripción de lo que se modificó en ese momento.
+
+Push:
+Un push es la acción de enviar los cambios guardados en el repositorio local hacia un repositorio en línea.
+Esto permite compartir el trabajo con otras personas y mantener el proyecto actualizado.
